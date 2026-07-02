@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="">Logo</a>
+            </div>
+            <ul class="navbar">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="content.html">Content</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="slider">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="images/slider2.jpg">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/slider1.jpg">
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-scrollbar"></div>
+
+                <div class="swiper-pagination"></div>
+
+            </div>
+
+
+        </section>
+        <section id="about_us">
+            <div class="about_container">
+                <div class="left" data-aos="fade-right">
+                    
+                    <img src="images/about_us.jpg" alt="">
+                </div>
+
+
+                <div class="right" data-aos="fade-left">
+                    <small>About Us</small>
+                    <h1>Lorenn Ipsum</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloremque dicta laborum, delectus
+                        consequuntur facilis ducimus velit deleniti nemo explicabo fugit voluptate earum voluptas atque
+                        iste, dolorem provident, odit aliquam corrupti?</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="service">
+            <div class="service_container">
+                <h1>Why shop with us</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt, quia. Praesentium a aperiam
+                    explicabo quibusdam aspernatur optio deleniti fuga totam itaque officiis dignissimos minima, quo
+                    molestias blanditiis repudiandae numquam necessitatibus.</p>
+
+                <div class="service_cards">
+                    <div class="card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fa-regular fa-truck"></i>
+                        <h2>Fast Delivery</h2>
+                        <p>Free shiipping to all township</p>
+                    </div>
+
+                    <div class="card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fa-solid fa-shield"></i>
+                        <h2>Securee Payment</h2>
+                        <p>Your payment is sevure with ouur enctyped system</p>
+                    </div>
+
+
+                    <div class="card" data-aos="fade-up" data-aos-delay="500">
+                        <i class="fa-solid fa-headset"></i>
+                        <h2>24/7 support</h2>
+                        <p>Our dedicaed team is here rro help you anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 by website. All right results</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            autoplay: { delay: 3000 },
+            speed: 3000,
+            effect: 'slide',
+            // fade,slide, coverflow
+
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            },
+            scrollbar: {
+                el: ".swiper-scrollbar",
+
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            }
+        });
+    </script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
